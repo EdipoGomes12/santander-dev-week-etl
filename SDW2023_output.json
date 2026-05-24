@@ -1,0 +1,32 @@
+[
+  {
+    "id": 4,
+    "name": "Pyterson",
+    "news": [
+      {
+        "icon": "https://github.io",
+        "description": "Olá Pyterson! Invista hoje mesmo no Santander e garanta o seu futuro financeiro sólido."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Pip",
+    "news": [
+      {
+        "icon": "https://github.io",
+        "description": "Olá Pip! Invista hoje mesmo no Santander e garanta o seu futuro financeiro sólido."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Pep",
+    "news": [
+      {
+        "icon": "https://github.io",
+        "description": "Olá Pep! Invista hoje mesmo no Santander e garanta o seu futuro financeiro sólido."
+      }
+    ]
+  }
+]
